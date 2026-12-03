@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
 
-LOG = os.environ.get("COWRIE_LOG", "/home/cowrie/cowrie/var/log/cowrie/cowrie.json")
+LOG = os.environ.get("COWRIE_LOG", "/home/cowrie/my-honeypot/var/log/cowrie/cowrie.json")
 DB = os.environ.get("DASH_DB", "/opt/dash/dash.db")
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEEP = {"cowrie.session.connect", "cowrie.login.success", "cowrie.login.failed",
