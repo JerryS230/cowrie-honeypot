@@ -1,10 +1,17 @@
-backups/
-*.db
-*.bak*
-*.pem
-cowrie_key*
-.env
-*.json
-downloads/
+# Python
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data and secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+*.log
+
+# Editor and OS files
 .DS_Store
+.idea/
+.vscode/
